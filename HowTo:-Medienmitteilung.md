@@ -48,4 +48,10 @@ Zuerst `make html serve` eingeben, dann `http://localhost:8000/category_medien.h
 
 ### 6. Pull Request erstellen
 
-Erstelle einen Pull Request gegen den `master`-branch auf https://github.com/ccc-ch/ccc-ch.ch.
+Zuerst die geänderte Datei committen:
+
+    $ git add content/de/medien/<medienmitteilung.md>
+    $ git commit
+    $ git push origin new-mm
+
+Erstelle dann einen Pull Request gegen den `master`-branch auf https://github.com/ccc-ch/ccc-ch.ch.
