@@ -21,6 +21,8 @@ Du benötigst Python 3. Zuerst musst du ein Virtualenv erstellen:
     $ pyvenv VIRTUAL
     $ source VIRTUAL/bin/activate
 
+(Mit Python 2 geht's auch, dann brauchst du statt `pyvenv` das `virtualenv` Paket.)
+
 Dann die Dependencies installieren:
 
     $ pip install -U -r requirements.txt
@@ -54,4 +56,4 @@ Zuerst die geänderte Datei committen:
     $ git commit -m "Medienmitteilung vom YYYY-MM-DD erfasst"
     $ git push origin new-mm
 
-Erstelle dann einen Pull Request gegen den `master`-branch auf https://github.com/ccc-ch/ccc-ch.ch.
+Erstelle dann einen Pull Request gegen den `master`-branch auf https://github.com/ccc-ch/ccc-ch.ch. Der PR sollte nun von jemandem mit SSH-Zugriff auf den Server gemerged und deployed werden.
