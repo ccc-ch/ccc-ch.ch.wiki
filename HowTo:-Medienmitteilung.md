@@ -51,7 +51,7 @@ Zuerst `make html serve` eingeben, dann `http://localhost:8000/category_medien.h
 Zuerst die geänderte Datei committen:
 
     $ git add content/de/medien/<medienmitteilung.md>
-    $ git commit
+    $ git commit -m "Medienmitteilung vom YYYY-MM-DD erfasst"
     $ git push origin new-mm
 
 Erstelle dann einen Pull Request gegen den `master`-branch auf https://github.com/ccc-ch/ccc-ch.ch.
